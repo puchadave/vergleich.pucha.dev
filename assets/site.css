@@ -60,3 +60,29 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 .footer-brand{padding:0 0 10px}
 .footer-brand-logo{display:block;width:76px;height:76px;object-fit:contain}
 @media(max-width:760px){.brand-contact{grid-template-columns:1fr;gap:18px}.brand-banner{margin-top:24px}.brand-logo{width:46px;height:46px;flex-basis:46px}}
+
+
+/* Refined responsive brand artwork */
+.brand.brand-mark{display:flex;align-items:center;justify-content:flex-start;min-width:0;width:min(220px,32vw);height:58px;letter-spacing:0}
+.brand-logo{display:block;width:100%;height:100%;max-width:220px;object-fit:contain;object-position:left center}
+.footer-brand{display:flex;align-items:center;justify-content:flex-start;padding:0 0 15px}
+.footer-brand-logo{display:block;width:min(220px,55vw);height:64px;object-fit:contain;object-position:left center}
+.brand-banner{width:min(1120px,100%);margin:30px auto 0;border:1px solid rgba(255,27,45,.28);border-radius:14px;overflow:hidden;background:#08090b;box-shadow:0 16px 42px rgba(0,0,0,.24)}
+.brand-banner picture,.brand-banner img{display:block;width:100%}
+.brand-banner img{height:auto;max-height:none;object-fit:contain}
+.brand-banner figcaption{padding:10px 16px;border-top:1px solid rgba(255,27,45,.22);font:10px/1.5 ui-monospace,monospace;letter-spacing:.11em;color:#aab0ba}
+.brand-contact{display:grid;grid-template-columns:minmax(230px,.72fr) minmax(0,1.28fr);gap:clamp(20px,4vw,48px);align-items:center;padding-top:64px;padding-bottom:64px}
+.brand-contact h2{font-size:clamp(25px,3.8vw,40px);line-height:1.14;margin:8px 0}
+.brand-contact-copy p{color:var(--muted);font-size:14px}
+.brand-contact-copy a{color:var(--fg);text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:4px}
+.contact-banner{min-width:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#08090b;box-shadow:0 12px 32px rgba(0,0,0,.2)}
+.contact-banner picture,.contact-banner img{display:block;width:100%}
+.contact-banner img{height:auto;object-fit:contain}
+@media(max-width:760px){
+ .brand.brand-mark{width:180px;height:48px}
+ .footer-brand-logo{width:190px;height:56px}
+ .brand-contact{grid-template-columns:1fr;gap:20px;padding-top:44px;padding-bottom:44px}
+ .brand-banner{margin-top:24px;border-radius:10px}
+ .brand-banner figcaption{font-size:9px}
+}
+@media(max-width:420px){.brand.brand-mark{width:158px;height:44px}}
