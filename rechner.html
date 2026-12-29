@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vergleichsrechner: Angebote selbst berechnen | PUCHA|DEV</title>
+<meta name="description" content="Vergleiche bis zu drei eigene Angebote anhand von Grundpreis, Einmalkosten, Verbrauch und Bonus. Die Berechnung läuft lokal im Browser.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://vergleich.pucha.dev/rechner.html">
+<meta name="theme-color" content="#0b0c0f">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="PUCHA|DEV Vergleich">
+<meta property="og:title" content="Vergleichsrechner: Angebote selbst berechnen | PUCHA|DEV">
+<meta property="og:description" content="Vergleiche bis zu drei eigene Angebote transparent anhand ihrer Gesamtkosten.">
+<meta property="og:url" content="https://vergleich.pucha.dev/rechner.html">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script src="/assets/calculator.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="wrap top">
+<a class="brand" href="/"><span>PUCHA<b>|</b>DEV</span><small>VERGLEICH</small></a>
+<nav class="nav"><a href="/#bereiche">Bereiche</a><a href="/methodik.html">Methodik</a><a href="/ratgeber.html">Ratgeber</a><a href="/rechner.html" aria-current="page">Rechner</a></nav>
+<a class="button" href="/">Startseite ↗</a>
+</header>
+<section class="pagehero"><div class="wrap">
+<p class="eyebrow">TOOLS / LOKALE BERECHNUNG</p>
+<h1>Angebote vergleichen.<br><em>Gesamtkosten erkennen.</em></h1>
+<p>Trage bis zu drei Angebote ein und stelle ihre Kosten auf derselben Laufzeit- und Verbrauchsbasis gegenüber.</p>
+</div></section>
+<main id="main" class="content">
+<p class="crumb"><a href="/">START</a> / RECHNER</p>
+<div class="box calc-disclaimer"><strong>Wichtiger Hinweis:</strong> Dies ist ein neutraler Rechenhelfer, kein Live-Tarifvergleich. Es werden keine Anbieterpreise abgerufen und keine Buchungen vermittelt. Die Eingaben werden ausschließlich im Browser verarbeitet und nicht an einen Server übertragen.</div>
+<form id="offer-form" class="calc-panel">
+<div class="calc-topline">
+<div><p class="eyebrow">01 / VERGLEICHSBASIS</p><h2>Gemeinsame Berechnungsbasis</h2></div>
+<label class="field period-field"><span>Berechnungszeitraum</span><span class="input-suffix"><input id="period" type="number" min="1" max="60" step="1" value="12" required><b>Monate</b></span></label>
+</div>
+<p class="calc-help">Bei Strom oder Gas kannst du die monatliche Verbrauchsmenge (Jahresverbrauch ÷ 12) als Menge pro Monat eintragen. Für einmalige Leistungen wie einen Mietwagen oder Paketversand kannst du den Zeitraum auf einen Monat setzen und die Menge entsprechend abbilden.</p>
+<div class="offer-grid">
+<section class="offer-card">
+<p class="eyebrow">ANGEBOT / 01</p><h3>Angebot A</h3>
+<label class="field"><span>Anbieter / Bezeichnung</span><input name="name1" type="text" maxlength="60" placeholder="z. B. Angebot A"></label>
+<label class="field"><span>Monatlicher Grundpreis (€)</span><input name="base1" type="number" min="0" step="0.01" value="0" inputmode="decimal"></label>
+<label class="field"><span>Einmalige Kosten (€)</span><input name="setup1" type="number" min="0" step="0.01" value="0" inputmode="decimal"></label>
+<label class="field"><span>Menge pro Monat</span><input name="qty1" type="number" min="0" step="0.01" value="0" inputmode="decimal"></label>
+<label class="field"><span>Preis pro Einheit (€)</span><input name="unit1" type="number" min="0" step="0.0001" value="0" inputmode="decimal"></label>
+<label class="field"><span>Einmaliger Bonus / Rabatt (€)</span><input name="discount1" type="number" min="0" step="0.01" value="0" inputmode="decimal"></label>
+</section>
+<section class="offer-card">
+<p class="eyebrow">ANGEBOT / 02</p><h3>Angebot B</h3>
+<label class="field"><span>Anbieter / Bezeichnung</span><input name="name2" type="text" maxlength="60" placeholder="z. B. Angebot B"></label>
+<label class="field"><span>Monatlicher Grundpreis (€)</span><input name="base2" type="number" min="0" step="0.01" value="0" inputmode="decimal"></label>
+<label class="field"><span>Einmalige Kosten (€)</span><input name="setup2" type="number" min="0" step="0.01" value="0" inputmode="decimal"></label>
+<label class="field"><span>Menge pro Monat</span><input name="qty2" type="number" min="0" step="0.01" value="0" inputmode="decimal"></label>
+<label class="field"><span>Preis pro Einheit (€)</span><input name="unit2" type="number" min="0" step="0.0001" value="0" inputmode="decimal"></label>
+<label class="field"><span>Einmaliger Bonus / Rabatt (€)</span><input name="discount2" type="number" min="0" step="0.01" value="0" inputmode="decimal"></label>
+</section>
+<section class="offer-card">
+<p class="eyebrow">ANGEBOT / 03</p><h3>Angebot C</h3>
+<label class="field"><span>Anbieter / Bezeichnung</span><input name="name3" type="text" maxlength="60" placeholder="z. B. Angebot C"></label>
+<label class="field"><span>Monatlicher Grundpreis (€)</span><input name="base3" type="number" min="0" step="0.01" value="0" inputmode="decimal"></label>
+<label class="field"><span>Einmalige Kosten (€)</span><input name="setup3" type="number" min="0" step="0.01" value="0" inputmode="decimal"></label>
+<label class="field"><span>Menge pro Monat</span><input name="qty3" type="number" min="0" step="0.01" value="0" inputmode="decimal"></label>
+<label class="field"><span>Preis pro Einheit (€)</span><input name="unit3" type="number" min="0" step="0.0001" value="0" inputmode="decimal"></label>
+<label class="field"><span>Einmaliger Bonus / Rabatt (€)</span><input name="discount3" type="number" min="0" step="0.01" value="0" inputmode="decimal"></label>
+</section>
+</div>
+<div class="calc-actions"><button class="button" type="submit">Gesamtkosten berechnen →</button><button class="button button-quiet" type="reset">Eingaben zurücksetzen</button></div>
+</form>
+<section id="results" class="results" aria-live="polite" aria-atomic="true">
+<p class="eyebrow">02 / ERGEBNIS</p><h2>Dein Vergleich</h2><p class="calc-help">Trage mindestens zwei Angebote ein und starte die Berechnung. Angebote ohne Bezeichnung oder mit ausschließlich leeren Kostenfeldern werden nicht berücksichtigt.</p>
+<div id="result-content" class="result-content"><p class="result-empty">Noch keine Berechnung durchgeführt.</p></div>
+</section>
+<section class="calc-notes">
+<h2>So funktioniert die Rechnung</h2>
+<p><strong>Gesamtkosten</strong> = Zeitraum × (monatlicher Grundpreis + Menge pro Monat × Preis pro Einheit) + einmalige Kosten − einmaliger Bonus/Rabatt.</p>
+<p>Das Ergebnis ist nur so belastbar wie die eingegebenen Angaben. Prüfe insbesondere Preisgarantien, Mindestlaufzeiten, Verbrauchsgrenzen, Bonusbedingungen, Steuern, Zusatzgebühren und Kündigungsbedingungen in den Originalunterlagen.</p>
+<p class="notice">Der Rechner berücksichtigt keine dynamischen Preisänderungen, Steuern oder Vertragsdetails, die du nicht selbst in die Felder einträgst. Ein rechnerisch günstigeres Angebot muss nicht das insgesamt passendere Angebot sein.</p>
+</section>
+</main>
+<footer class="footer"><div class="wrap"><div class="links"><a href="/methodik.html">Methodik</a><a href="/ratgeber.html">Ratgeber</a><a href="/rechner.html">Rechner</a><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><a href="https://pucha.dev/">PUCHA|DEV Hauptseite ↗</a></div><div class="footbottom"><span>© 2026 PUCHA|DEV</span><span>LOKALE BERECHNUNG · KEINE LIVE-PREISDATEN</span></div></div></footer>
+</body></html>
