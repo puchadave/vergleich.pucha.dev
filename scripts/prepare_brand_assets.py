@@ -140,8 +140,8 @@ def save_social_preview() -> dict[str, int | str]:
 def build_brand_markup() -> None:
     brand = (
         '<a class="brand brand-mark" href="/" aria-label="PUCHA|DEV Vergleich">'
-        '<img class="brand-logo" src="/assets/brand/vergleich-logo-quer.webp" '
-        'alt="" width="220" height="90" fetchpriority="high" decoding="async"></a>'
+        '<img class="brand-logo" src="/assets/brand/vergleich-logo-schrift.webp" '
+        'alt="PUCHA|DEV Vergleich" width="68" height="68" fetchpriority="high" decoding="async"></a>'
     )
     footer_logo = (
         '<div class="footer-brand"><img class="footer-brand-logo" '
