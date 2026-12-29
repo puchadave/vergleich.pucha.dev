@@ -18,6 +18,19 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure Pages
         uses: actions/configure-pages@v5
+      - name: Fetch official comparison brand artwork
+        run: |
+          mkdir -p assets/brand-source
+          curl --fail --silent --show-error --location https://raw.githubusercontent.com/puchadave/assets/main/assets/img/puchadev/vergleich/logo_quer.png -o assets/brand-source/vergleich-logo-quer.png
+          curl --fail --silent --show-error --location https://raw.githubusercontent.com/puchadave/assets/main/assets/img/puchadev/vergleich/logo_schrift.png -o assets/brand-source/vergleich-logo-schrift.png
+          curl --fail --silent --show-error --location https://raw.githubusercontent.com/puchadave/assets/main/assets/img/puchadev/vergleich/banner.jpeg -o assets/brand-source/vergleich-banner.jpeg
+          cp assets/brand-source/vergleich-banner.jpeg assets/brand-source/vergleich-social.jpeg
+          curl --fail --silent --show-error --location https://raw.githubusercontent.com/puchadave/assets/main/assets/img/puchadev/vergleich/banner-kontakt-v2.jpeg -o assets/brand-source/vergleich-contact-banner.jpeg
+          curl --fail --silent --show-error --location https://raw.githubusercontent.com/puchadave/assets/main/assets/img/puchadev/pucha-dev-mark.svg -o assets/brand-source/pucha-dev-mark.svg
+      - name: Optimize and apply official brand assets
+        run: |
+          python3 -m pip install --disable-pip-version-check Pillow
+          python3 scripts/prepare_brand_assets.py
       - name: Upload static site
         uses: actions/upload-pages-artifact@v3
         with:

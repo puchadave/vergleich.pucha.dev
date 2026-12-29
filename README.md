@@ -4,40 +4,35 @@ Eigenständige, responsive Vergleichs- und Entscheidungshilfe unter https://verg
 
 ## Umfang
 
-- Internet / DSL
-- Mobilfunk
-- Strom
-- Gas
-- Paketversand
-- Mietwagen
-- Vergleichsmethodik und redaktioneller Ratgeber
-- Browser-lokaler Rechner zum Gegenüberstellen von bis zu drei selbst eingegebenen Angeboten
+Internet / DSL, Mobilfunk, Strom, Gas, Paketversand, Mietwagen, Vergleichsmethodik, Ratgeber und ein browser-lokaler Rechner zum Gegenüberstellen von bis zu drei selbst eingegebenen Angeboten.
+
+## Offizielle Markenassets
+
+Die Website verwendet die offizielle Vergleichsmarke aus `puchadave/assets/assets/img/puchadev/vergleich/`:
+- `logo_quer.png` als primäres Kopfzeilenlogo
+- `logo_schrift.png` als ergänzendes Footer-Logo
+- `banner.jpeg` als Hauptbanner
+- `banner-kontakt-v2.jpeg` als Kontaktbanner
+- `pucha-dev-mark.svg` als Favicon
+
+Beim GitHub-Pages-Build werden die Dateien aus dem öffentlichen `puchadave/assets`-Repository geholt, lokal in optimierte WebP-Dateien umgewandelt und in die statische Website eingebaut. Zur Laufzeit werden keine externen Bildserver kontaktiert. Das Hauptbanner bleibt zusätzlich als JPEG für Open-Graph-Vorschaubilder verfügbar.
 
 ## Transparenz und Funktionsgrenzen
 
-Die Website ist eine redaktionelle Vergleichshilfe, keine Live-Tarifdatenbank. Sie ruft keine aktuellen Anbieterpreise ab, behauptet keine vollständige Marktübersicht, erzeugt keine Anbieter-Rankings und vermittelt keine Verträge. Der Rechner verarbeitet die Eingaben ausschließlich im Browser; es gibt keine Übermittlung an einen Rechnerdienst und keine Speicherung durch die Website.
-
-Es sind keine Affiliate-Widgets, Affiliate-IDs, Tracking-Skripte, Analyse-Dienste, Werbepixel oder externen Schriftbibliotheken integriert. Partnerprogramme dürfen nur nach eigenständiger Prüfung ihrer Teilnahmebedingungen, Zulässigkeit, Einwilligungsanforderungen und Offenlegung integriert werden.
+Redaktionelle Vergleichshilfe, keine Live-Tarifdatenbank. Keine vollständige Anbieterabdeckung, keine automatischen Anbieterrankings, keine Buchungsfunktion und keine Vertragsvermittlung. Der Rechner verarbeitet die Eingaben ausschließlich lokal im Browser. Es sind keine Affiliate-Widgets, Affiliate-IDs, Tracking-Skripte, Analyse-Dienste oder Werbepixel eingebunden.
 
 ## Deployment
 
-- GitHub Pages Workflow: `.github/workflows/pages.yml` (GitHub Actions)
+- GitHub Pages Workflow: `.github/workflows/pages.yml`
 - Default Branch: `main`
-- Repository-Datei `CNAME`: enthält `vergleich.pucha.dev` als dokumentierten Domainwert; bei einem Custom-Actions-Workflow wird diese Datei laut GitHub nicht zur Domainkonfiguration verwendet.
-- GitHub-Konfiguration: Repository → Settings → Pages → Custom domain → `vergleich.pucha.dev` speichern.
-- deSEC-DNS: CNAME-Record, Name `vergleich`, Ziel `puchadave.github.io.` (ohne Repository-Namen im Ziel).
-- Anschließend DNS-Auflösung und HTTPS-Status in GitHub Pages prüfen. HTTPS erst aktivieren, wenn GitHub das Zertifikat bereitstellt.
+- Custom Domain: `vergleich.pucha.dev`
+- deSEC: CNAME `vergleich` → `puchadave.github.io.`
+- GitHub: Repository → Settings → Pages → Custom domain → `vergleich.pucha.dev`
 
-## Vor öffentlichem Produktivbetrieb zwingend
+## Vor öffentlichem Betrieb
 
-1. Impressum: Platzhalter auf `impressum.html` anhand des tatsächlichen Betreibers und der ladungsfähigen Anbieteranschrift vollständig und rechtlich korrekt ersetzen.
-2. Datenschutz: `datenschutz.html` anhand der realen Hosting-, Log-, Kontakt- und Dienstekonfiguration prüfen und vervollständigen.
-3. DNS: CNAME bei deSEC prüfen; Custom Domain zusätzlich unter Repository Settings → Pages eintragen. Bei GitHub Actions reicht die CNAME-Datei im Repository allein nicht aus.
-4. Deployment: letzten GitHub Actions Pages-Lauf auf `success` prüfen.
-5. Live-Prüfung: Domain, TLS, Canonicals, Sitemap, Mobilansicht, Links und Browser-Konsole testen.
-
-Die Impressumsangaben enthalten bis zur Bestätigung des Betreibermodells bewusst Platzhalter. Die Datenschutzhinweise beschreiben den aktuell implementierten statischen Rechner und müssen mit der tatsächlichen Hosting- und Betreiberkonfiguration abgeglichen werden. Die Website ist technisch vorbereitet, aber rechtlich nicht veröffentlichungsfertig, solange die Impressumsangaben offen sind.
+Impressumsangaben und Datenschutzhinweise müssen anhand des tatsächlichen Betreibers, Hosting-Setups und Geschäftsmodells geprüft werden. Keine Live-Preise oder Vermittlungsfunktionen behaupten, solange diese technisch und rechtlich nicht umgesetzt sind.
 
 ## Design
 
-PUCHA|DEV: Near-black `#0b0c0f`, Signal Red `#ff1b2d`, kontrastreiche Typografie, semantisches HTML, responsive Layouts und Reduced-Motion-Unterstützung.
+PUCHA|DEV: Near-black `#0b0c0f`, Signal Red `#ff1b2d`, responsive semantische HTML-Struktur und Reduced-Motion-Unterstützung.

@@ -41,3 +41,22 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 @media(max-width:850px) { .offer-grid { grid-template-columns:1fr 1fr; } .calc-topline { align-items:start; flex-direction:column; } }
 @media(max-width:560px) { .offer-grid { grid-template-columns:1fr; } .calc-panel { padding:17px; } .result-row { align-items:flex-start; } .result-prices { white-space:normal; } .calc-actions .button { width:100%; text-align:center; } }
 @media(prefers-reduced-motion:reduce) { .button { transition:none; } }
+
+
+/* Official PUCHA|DEV Vergleich brand artwork */
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand-mark{letter-spacing:.06em}
+.brand-logo{display:block;width:52px;height:52px;object-fit:contain;flex:0 0 52px}
+.brand-name{display:flex;flex-direction:column;line-height:1.12;font-size:15px;font-weight:900;letter-spacing:.08em}
+.brand-name small{display:block;margin-top:5px;color:var(--muted);font:10px/1.2 ui-monospace,monospace;letter-spacing:.24em}
+.brand-banner{margin:34px auto 0;max-width:980px;border:1px solid rgba(255,27,45,.4);border-radius:10px;overflow:hidden;background:#08090b}
+.brand-banner img{display:block;width:100%;height:auto;max-height:520px;object-fit:cover}
+.brand-banner figcaption{padding:10px 14px;border-top:1px solid rgba(255,27,45,.28);font:10px ui-monospace,monospace;letter-spacing:.12em;color:#9da4b0}
+.brand-contact{display:grid;grid-template-columns:minmax(230px,.8fr) minmax(0,1.2fr);gap:30px;align-items:center;padding-top:58px;padding-bottom:58px}
+.brand-contact h2{font-size:clamp(25px,3.8vw,38px);line-height:1.16;margin:8px 0}
+.brand-contact-copy p{color:var(--muted);font-size:14px}
+.brand-contact-copy a{color:var(--fg);text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:4px}
+.contact-banner{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+.footer-brand{padding:0 0 10px}
+.footer-brand-logo{display:block;width:76px;height:76px;object-fit:contain}
+@media(max-width:760px){.brand-contact{grid-template-columns:1fr;gap:18px}.brand-banner{margin-top:24px}.brand-logo{width:46px;height:46px;flex-basis:46px}}
